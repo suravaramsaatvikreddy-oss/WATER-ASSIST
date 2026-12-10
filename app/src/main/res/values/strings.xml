@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SaatvikWater</string>
+    <string name="channel_reminder_name">Water reminders</string>
+    <string name="channel_reminder_desc">Alarm-style hydration reminders that speak out loud</string>
+    <string name="popup_title">Time to Hydrate, SAATVIK!</string>
+    <string name="popup_drank">I Drank Water (+250 ml)</string>
+    <string name="popup_snooze">Snooze 10 Min</string>
+</resources>
